@@ -1,0 +1,22 @@
+{
+    "name": "Abdihakim Mohamed Portfolio",
+    "short_name": "Hakimu Portfolio",
+    "description": "Safaricom Employee | Tech Enthusiast | Creative Thinker",
+    "start_url": "/index.html",
+    "display": "standalone",
+    "background_color": "#020617",
+    "theme_color": "#00f3ff",
+    "icons": [
+        {
+            "src": "assets/images/logo.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "assets/images/logo.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
